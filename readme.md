@@ -1,0 +1,1 @@
+Docs and things about k8s internals
